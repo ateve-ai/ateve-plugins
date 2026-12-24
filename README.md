@@ -1,26 +1,45 @@
 # Ateve Plugins
 
-Official Ateve Search plugin marketplace for **OpenAI Codex** and **Anthropic Claude Code**.
+Official Ateve Search plugin marketplace and hosted MCP setup for **Claude Code**, **OpenAI Codex**, and **Cursor**.
 
-## Install in Codex
+> **Keyless by default**: `https://mcp.ateve.ai/mcp` works out of the box without registration or an API key for `ateve_web_search` and `ateve_fetch`. Sign in via OAuth or add a Bearer API key anytime for higher limits and full tool access (`ateve_image_search`, `ateve_video_search`, `ateve_jev`).
 
-```bash
-codex plugin marketplace add ateve-ai/ateve-plugins
-codex plugin add ateve@ateve
-```
+## Quick Start (One-Line Keyless MCP)
 
-## Install in Claude Code
+### Claude Code
 
 ```bash
+# Option A: Plugin bundle (MCP + ateve-search skill)
 claude plugin marketplace add ateve-ai/ateve-plugins
 claude plugin install ateve@ateve
+
+# Option B: Direct remote MCP (no API key required)
+claude mcp add --transport http ateve https://mcp.ateve.ai/mcp
 ```
 
-Or inside an interactive Claude Code session:
+### OpenAI Codex
 
-```text
-/plugin marketplace add ateve-ai/ateve-plugins
-/plugin install ateve@ateve
+```bash
+# Option A: Plugin bundle (MCP + ateve-search skill)
+codex plugin marketplace add ateve-ai/ateve-plugins
+codex plugin add ateve@ateve
+
+# Option B: Direct remote MCP (no API key required)
+codex mcp add ateve --url https://mcp.ateve.ai/mcp
+```
+
+### Cursor
+
+Add to `~/.cursor/mcp.json` (no API key required):
+
+```json
+{
+  "mcpServers": {
+    "ateve": {
+      "url": "https://mcp.ateve.ai/mcp"
+    }
+  }
+}
 ```
 
 ## What's Included
