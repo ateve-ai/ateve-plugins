@@ -1,0 +1,19 @@
+{
+  "name": "ateve",
+  "version": "1.0.0",
+  "description": "Search the web, images, and videos, fetch clean Markdown page content, and run structured evaluations via Ateve's hosted MCP server (https://mcp.ateve.ai/mcp).",
+  "author": {
+    "name": "Ateve",
+    "url": "https://ateve.ai/"
+  },
+  "homepage": "https://ateve.ai/",
+  "repository": "https://github.com/ateve-ai/ateve-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "search",
+    "web-search",
+    "fetch",
+    "mcp",
+    "ateve"
+  ]
+}

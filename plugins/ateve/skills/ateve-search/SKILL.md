@@ -1,0 +1,23 @@
+---
+name: ateve-search
+description: Use Ateve MCP tools for web search, clean Markdown URL fetching, image/video search, and structured evaluations. Trigger whenever you need current documentation, library APIs, error explanations, recent releases, live facts, or full page content from URLs.
+---
+
+# Ateve Search
+
+When this plugin is enabled, prefer the bundled `ateve` MCP server (`https://mcp.ateve.ai/mcp`) for external web research and page reading.
+
+## Available MCP Tools
+
+- `ateve_web_search`: Search the web for current documentation, GitHub issues, release notes, news, and technical references. Supports date range and domain filters, result count control, and optional matching highlights.
+- `fetch`: Read a known URL and return its page title and clean Markdown content. Use this after `ateve_web_search` when snippets are not enough and you need exact API signatures, config examples, or full articles.
+- `ateve_images_search`: Find relevant images and their source pages.
+- `ateve_videos_search`: Find relevant videos and their watch pages.
+- `jev`: Run structured choice, score, or yes/no evaluations.
+
+## Workflow
+
+1. **Search first**: Call `ateve_web_search` with a concise, targeted query. Use domain filters (such as official docs domains) or date ranges when looking for recent releases or specific library documentation.
+2. **Fetch when depth matters**: Call `fetch` on the most authoritative URL(s) returned by search when you need complete code examples, full specifications, or exact quotes.
+3. **Cite sources**: Include clickable source URLs for factual claims, versions, and documentation references retrieved via Ateve.
+4. **Authentication**: The hosted Ateve MCP server supports OAuth sign-in (`https://app.ateve.ai`) and API key authentication (`Authorization: Bearer <ATEVE_API_KEY>`). If a tool call reports an authentication error, prompt the user to complete Ateve sign-in in their client.

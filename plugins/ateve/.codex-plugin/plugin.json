@@ -1,0 +1,38 @@
+{
+  "name": "ateve",
+  "version": "1.0.0",
+  "description": "Search the web, images, and videos, fetch clean Markdown page content, and run structured evaluations with Ateve.",
+  "author": {
+    "name": "Ateve",
+    "url": "https://ateve.ai/"
+  },
+  "homepage": "https://ateve.ai/",
+  "repository": "https://github.com/ateve-ai/ateve-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "search",
+    "web-search",
+    "fetch",
+    "mcp",
+    "ateve"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ateve Search",
+    "shortDescription": "Web search, page fetch, and media search built for AI",
+    "longDescription": "Connect Codex to Ateve's hosted MCP server to search the web, images, and videos, extract clean Markdown from URLs, and run structured evaluations with citations.",
+    "developerName": "Ateve",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "websiteURL": "https://ateve.ai/",
+    "privacyPolicyURL": "https://ateve.ai/privacy",
+    "termsOfServiceURL": "https://ateve.ai/terms",
+    "supportURL": "https://docs.ateve.ai/get-started/mcp",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Search the web with Ateve for the latest official documentation and cite source URLs"
+    ],
+    "screenshots": []
+  }
+}
