@@ -25,7 +25,7 @@ Or inside an interactive Claude Code session:
 
 ## What's Included
 
-- **`plugins/ateve`**: Connects to Ateve's hosted MCP server (`https://mcp.ateve.ai/mcp`) and bundles the `ateve-search` skill for web search (`ateve_web_search`), clean Markdown URL reading (`fetch`), media search (`ateve_images_search`, `ateve_videos_search`), and structured evaluations (`jev`).
+- **`plugins/ateve`**: Connects to Ateve's hosted MCP server (`https://mcp.ateve.ai/mcp`) and bundles the `ateve-search` skill for web search (`ateve_web_search`), clean Markdown URL reading (`ateve_fetch`), media search (`ateve_image_search`, `ateve_video_search`), and structured evaluations (`ateve_jev`).
 
 ## Documentation & Links
 

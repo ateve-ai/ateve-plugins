@@ -7,11 +7,11 @@ Connects directly to Ateve's hosted remote MCP server (`https://mcp.ateve.ai/mcp
 ## Included Components
 
 - **Remote MCP Server (`ateve`)**: Streamable HTTP endpoint at `https://mcp.ateve.ai/mcp` with OAuth 2.1 discovery (`https://app.ateve.ai`).
-  - `ateve_web_search` — Web search with snippets, highlights, date range, and domain filters.
-  - `fetch` — Clean Markdown page extraction for known URLs.
-  - `ateve_images_search` — Image search with source pages.
-  - `ateve_videos_search` — Video search with watch pages.
-  - `jev` — Structured choice, score, and yes/no evaluation.
+  - `ateve_web_search` — Web search with snippets, highlights, date range, and domain filters (free tier available without an API key).
+  - `ateve_fetch` — Clean Markdown page extraction for known URLs (free tier available without an API key).
+  - `ateve_image_search` — Image search with source pages (requires sign-in or API key).
+  - `ateve_video_search` — Video search with watch pages (requires sign-in or API key).
+  - `ateve_jev` — Structured choice, score, and yes/no evaluation (requires sign-in or API key).
 - **Skill (`ateve-search`)**: Guides the agent to use Ateve for live documentation, debugging, release notes, and cited research.
 
 ## Authentication
