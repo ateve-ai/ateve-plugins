@@ -1,7 +1,7 @@
 {
   "name": "ateve",
   "displayName": "Ateve Search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search the web and fetch clean Markdown pages via Ateve's keyless hosted MCP server (https://mcp.ateve.ai/mcp).",
   "author": {
     "name": "Ateve",
@@ -18,6 +18,6 @@
     "ateve"
   ],
   "logo": "./assets/logo.png",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.cursor-mcp.json",
   "skills": "./skills/"
 }

@@ -1,6 +1,6 @@
 {
   "name": "ateve",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search the web, images, and videos, fetch clean Markdown page content, and run structured evaluations with Ateve.",
   "author": {
     "name": "Ateve",
@@ -17,7 +17,7 @@
     "ateve"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.codex-mcp.json",
   "interface": {
     "displayName": "Ateve Search",
     "shortDescription": "Web search, page fetch, and media search built for AI",

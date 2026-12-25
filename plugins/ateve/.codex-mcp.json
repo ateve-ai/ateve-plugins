@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ateve": {
+      "type": "http",
+      "url": "https://mcp.ateve.ai/mcp?client=codex-plugin",
+      "http_headers": {
+        "x-ateve-source": "codex-plugin"
+      }
+    }
+  }
+}

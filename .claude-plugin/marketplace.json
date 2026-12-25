@@ -10,7 +10,7 @@
     {
       "name": "ateve",
       "description": "Search the web, images, and videos, fetch clean Markdown page content, and run structured evaluations via Ateve's hosted MCP server.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Ateve",
         "url": "https://ateve.ai/"
