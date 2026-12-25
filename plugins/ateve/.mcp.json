@@ -2,7 +2,10 @@
   "mcpServers": {
     "ateve": {
       "type": "http",
-      "url": "https://mcp.ateve.ai/mcp"
+      "url": "https://mcp.ateve.ai/mcp?client=claude-code-plugin",
+      "headers": {
+        "x-ateve-source": "claude-code-plugin"
+      }
     }
   }
 }
